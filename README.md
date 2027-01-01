@@ -1,7 +1,6 @@
 <div align="center">
   <!-- Custom Hero Banner (Upload banner.jpg to your ahad000dev repo root) -->
-  <img src="./banner.jpg" alt="Abdul Ahad — Web Developer Banner" width="100%" />
-
+  <img src="https://raw.githubusercontent.com/ahad000dev/ahad000dev/main/banner.png" alt="Abdul Ahad — Web Developer Banner" width="100%" />
   <!-- Animated Waving Header -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Abdul%20Ahad&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Junior%20Full-Stack%20Developer%20%7C%20Creative%20Frontend%20Engineer&descSize=16&descAlignY=62&animation=fadeIn" width="100%"/>
 
@@ -50,7 +49,7 @@
     </td>
     <td width="33%" align="center" valign="middle">
       <!-- Developer Portrait (Upload profile.png to your ahad000dev repo root) -->
-      <img src="./profile.png" alt="Abdul Ahad — Developer Portrait" width="100%" style="border-radius: 12px;" />
+      <img src="https://raw.githubusercontent.com/ahad000dev/ahad000dev/main/profile.png" alt="Abdul Ahad — Developer Portrait" width="100%" />
       <br/>
       <sub><b>Abdul Ahad</b> • CSE @ IUB</sub>
     </td>
